@@ -1,3 +1,6 @@
+# This example demonstrates how to use Foundry Local with the OpenAI Python SDK
+
+# Import necessary modules
 import openai
 from foundry_local import FoundryLocalManager
 

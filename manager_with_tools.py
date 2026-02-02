@@ -1,3 +1,6 @@
+# This example demonstrates how to use Foundry Local with the OpenAI Python SDK for tool calling
+
+# Import necessary modules
 from openai import OpenAI
 import json
 

@@ -1,3 +1,6 @@
+## This example demonstrates how to use Foundry Local with LangChain
+
+# Import necessary modules
 import os
 
 from langchain_openai import ChatOpenAI

@@ -1,3 +1,6 @@
+# This example demonstrates how to use Foundry Local Manager to manage local models
+
+# Import FoundryLocalManager from the foundry_local package
 from foundry_local import FoundryLocalManager
 
 # By using an alias, the most suitable model will be selected

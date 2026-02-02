@@ -1,3 +1,6 @@
+# This example demonstrates how to initialize Foundry Local Manager with a specific model alias
+
+# Import FoundryLocalManager from the foundry_local package
 from foundry_local import FoundryLocalManager
 
 # Define the model alias to use
